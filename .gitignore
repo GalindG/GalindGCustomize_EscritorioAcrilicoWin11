@@ -1,0 +1,15 @@
+# Compilaciones de Windows
+*.exe
+*.pdb
+*.obj
+/bin/
+/obj/
+/.idea/
+/FondoPantallaSinCuadro.jpg
+
+# Preferencias locales y registros de preparación
+/configuracion.json
+/configuracion.json.bak
+/configuracion.json.tmp
+/preparacion.txt
+/traslado.txt
