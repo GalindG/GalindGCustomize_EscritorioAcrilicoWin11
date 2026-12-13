@@ -32,7 +32,7 @@ Agrupa aplicaciones, carpetas y enlaces en una cuadrícula que puedes mover y pe
 
 ## Instalación
 
-Ejecuta `Instalar GalindGCustomize.exe` y selecciona las opciones que quieras aplicar. El instalador coloca el programa en `%LOCALAPPDATA%\Programs\GalindGCustomize`, crea la carpeta de accesos en Documentos y agrega una entrada al menú Inicio.
+Descarga el [instalador de GalindGCustomize](https://github.com/GalindG/GalindGCustomize_EscritorioAcrilicoWin11/releases/latest/download/Instalar-GalindGCustomize.exe), ejecútalo y elige las opciones que quieras aplicar. El instalador coloca el programa en `%LOCALAPPDATA%\Programs\GalindGCustomize`, crea la carpeta de accesos en Documentos y agrega una entrada al menú Inicio.
 
 - **Trasladar accesos.** Mueve los accesos directos visibles del escritorio personal a la carpeta del panel.
 - **Integrar la Papelera.** Agrega un acceso a la Papelera real de Windows y usa el icono configurado en el equipo al instalar. Puedes ocultar su icono exterior desde el instalador.
